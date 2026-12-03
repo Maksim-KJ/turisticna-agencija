@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Potep po svetu | Kontakt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="glava">
+        <a class="logo" href="index.html">Potep po svetu</a>
+        <nav aria-label="Glavna navigacija">
+            <a href="index.html">Domov</a>
+            <a href="ponudba.html">Ponudba</a>
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+    </header>
+
+    <main class="vsebina">
+        <section class="naslov-strani">
+            <p class="nadnaslov">Z veseljem vam pomagamo</p>
+            <h1>Kontakt</h1>
+            <p>Pišite nam ali nas pokličite za več informacij o izletih.</p>
+        </section>
+
+        <section class="kontaktni-podatki">
+            <div>
+                <h2>Turistična agencija Potep po svetu</h2>
+                <p><strong>E-pošta:</strong> info@potep-posvetu.si</p>
+                <p><strong>Telefon:</strong> 01 234 56 78</p>
+                <p><strong>Naslov:</strong> Glavna ulica 10, 1000 Ljubljana</p>
+            </div>
+
+            <form action="#" method="post">
+                <label for="ime">Ime in priimek</label>
+                <input type="text" id="ime" name="ime" required>
+
+                <label for="email">E-poštni naslov</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="sporocilo">Sporočilo</label>
+                <textarea id="sporocilo" name="sporocilo" rows="5" required></textarea>
+
+                <button class="gumb" type="submit">Pošlji sporočilo</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Potep po svetu</p>
+    </footer>
+</body>
+</html>
